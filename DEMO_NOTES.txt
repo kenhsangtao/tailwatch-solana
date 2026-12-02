@@ -1,0 +1,4 @@
+This is a labelled replay of actual captured executable output and a saved real API response.
+It is not a continuous desktop screen recording. Still frames and GIFs are demo visualizations,
+not browser screenshots. Capture transcript is included; no new live comparison is claimed.
+Voiceover: none. Duration: 72 seconds. Data attribution: CoinGecko.

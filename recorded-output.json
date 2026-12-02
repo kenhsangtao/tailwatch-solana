@@ -1,0 +1,55 @@
+{
+  "replay_stdout": "Observed 20 pools. Saved evidence and report: demo-run\n",
+  "test_stdout": "test_disappearance_is_unknown (test_tailwatch.Tests.test_disappearance_is_unknown) ... ok\ntest_html_escapes_untrusted_pool_names (test_tailwatch.Tests.test_html_escapes_untrusted_pool_names) ... ok\ntest_loss_and_boundary (test_tailwatch.Tests.test_loss_and_boundary) ... ok\ntest_missing_not_zero (test_tailwatch.Tests.test_missing_not_zero) ... ok\ntest_zero_and_invalid_numbers (test_tailwatch.Tests.test_zero_and_invalid_numbers) ... ok\n\n----------------------------------------------------------------------\nRan 5 tests in 0.000s\n\nOK\n",
+  "snapshot_time": "2026-12-02T15:36:59.599385+00:00",
+  "sha256": "18975d52321f4d751cc70b4375969f4d07d76263934d52819a9aa71e8b46aaea",
+  "pools": 20,
+  "flagged": 12,
+  "examples": [
+    {
+      "id": "solana_BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi",
+      "address": "BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi",
+      "name": "BUFFETTCOIN / SOL",
+      "liquidity_usd": 9715.6014,
+      "volume_24h_usd": 4575354.14724801,
+      "price_change_24h_pct": -49.132,
+      "volume_liquidity_ratio": 470.92855695459167,
+      "liquidity_change_pct": null,
+      "flags": [
+        "Liquidity below $50,000",
+        "24h volume / current liquidity at least 10x",
+        "Absolute 24h price move at least 30%"
+      ]
+    },
+    {
+      "id": "solana_Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers",
+      "address": "Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers",
+      "name": "BRK.Bx / SOL",
+      "liquidity_usd": 46910.8883,
+      "volume_24h_usd": 11685279.2021183,
+      "price_change_24h_pct": -40.173,
+      "volume_liquidity_ratio": 249.09524474125766,
+      "liquidity_change_pct": null,
+      "flags": [
+        "Liquidity below $50,000",
+        "24h volume / current liquidity at least 10x",
+        "Absolute 24h price move at least 30%"
+      ]
+    },
+    {
+      "id": "solana_D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt",
+      "address": "D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt",
+      "name": "INFINITE / SOL",
+      "liquidity_usd": 30742.7022,
+      "volume_24h_usd": 1199248.74393141,
+      "price_change_24h_pct": -82.371,
+      "volume_liquidity_ratio": 39.009217086044245,
+      "liquidity_change_pct": null,
+      "flags": [
+        "Liquidity below $50,000",
+        "24h volume / current liquidity at least 10x",
+        "Absolute 24h price move at least 30%"
+      ]
+    }
+  ]
+}
