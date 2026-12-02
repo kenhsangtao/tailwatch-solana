@@ -1,0 +1,267 @@
+{
+  "captured_at": "2026-12-02T15:36:59.599385+00:00",
+  "baseline_at": null,
+  "sources": [
+    "https://api.coingecko.com/api/v3/onchain/networks/solana/trending_pools"
+  ],
+  "sha256": "18975d52321f4d751cc70b4375969f4d07d76263934d52819a9aa71e8b46aaea",
+  "rows": [
+    {
+      "id": "solana_BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi",
+      "address": "BWLssMwteqmTko46cZgcnAvubMJS2BJ3DijCKcsU9nhi",
+      "name": "BUFFETTCOIN / SOL",
+      "liquidity_usd": 9715.6014,
+      "volume_24h_usd": 4575354.14724801,
+      "price_change_24h_pct": -49.132,
+      "volume_liquidity_ratio": 470.92855695459167,
+      "liquidity_change_pct": null,
+      "flags": [
+        "Liquidity below $50,000",
+        "24h volume / current liquidity at least 10x",
+        "Absolute 24h price move at least 30%"
+      ]
+    },
+    {
+      "id": "solana_Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers",
+      "address": "Bxmqw98rbnVUBX4FdzqZVY1HiYwsomh2oek93dkHeers",
+      "name": "BRK.Bx / SOL",
+      "liquidity_usd": 46910.8883,
+      "volume_24h_usd": 11685279.2021183,
+      "price_change_24h_pct": -40.173,
+      "volume_liquidity_ratio": 249.09524474125766,
+      "liquidity_change_pct": null,
+      "flags": [
+        "Liquidity below $50,000",
+        "24h volume / current liquidity at least 10x",
+        "Absolute 24h price move at least 30%"
+      ]
+    },
+    {
+      "id": "solana_D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt",
+      "address": "D4vs4bTfSRRPaew5uLSkxbsgSTxYqkGRJiokfNMwSHKt",
+      "name": "INFINITE / SOL",
+      "liquidity_usd": 30742.7022,
+      "volume_24h_usd": 1199248.74393141,
+      "price_change_24h_pct": -82.371,
+      "volume_liquidity_ratio": 39.009217086044245,
+      "liquidity_change_pct": null,
+      "flags": [
+        "Liquidity below $50,000",
+        "24h volume / current liquidity at least 10x",
+        "Absolute 24h price move at least 30%"
+      ]
+    },
+    {
+      "id": "solana_3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "address": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "name": "Warren / BRK.Bx",
+      "liquidity_usd": 81559.3757,
+      "volume_24h_usd": 7273673.21316215,
+      "price_change_24h_pct": 1973.322,
+      "volume_liquidity_ratio": 89.1825513711252,
+      "liquidity_change_pct": null,
+      "flags": [
+        "24h volume / current liquidity at least 10x",
+        "Absolute 24h price move at least 30%"
+      ]
+    },
+    {
+      "id": "solana_7hd1X8mJcBfZKsHNH14FjSEzhXv11WsbYtV78hKQvJai",
+      "address": "7hd1X8mJcBfZKsHNH14FjSEzhXv11WsbYtV78hKQvJai",
+      "name": "DELIA / SOL",
+      "liquidity_usd": 28625.2844,
+      "volume_24h_usd": 620218.054379674,
+      "price_change_24h_pct": 18.324,
+      "volume_liquidity_ratio": 21.666790998927997,
+      "liquidity_change_pct": null,
+      "flags": [
+        "Liquidity below $50,000",
+        "24h volume / current liquidity at least 10x"
+      ]
+    },
+    {
+      "id": "solana_EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b",
+      "address": "EvsNVnUzckXUndTwga3bDmKygQLbYDARAjHz6DikQp6b",
+      "name": "CatBoy / SOL",
+      "liquidity_usd": 111306.1703,
+      "volume_24h_usd": 1824034.78394483,
+      "price_change_24h_pct": 2333.246,
+      "volume_liquidity_ratio": 16.387544185812583,
+      "liquidity_change_pct": null,
+      "flags": [
+        "24h volume / current liquidity at least 10x",
+        "Absolute 24h price move at least 30%"
+      ]
+    },
+    {
+      "id": "solana_Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "name": "CLAUDIA / SOL",
+      "liquidity_usd": 584661.003,
+      "volume_24h_usd": 11449725.4685694,
+      "price_change_24h_pct": 101.147,
+      "volume_liquidity_ratio": 19.583528591472348,
+      "liquidity_change_pct": null,
+      "flags": [
+        "24h volume / current liquidity at least 10x",
+        "Absolute 24h price move at least 30%"
+      ]
+    },
+    {
+      "id": "solana_HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
+      "address": "HbF4gZka29r4tdUf7eJ17i3HfcfrzfK4rfTNGGtN8y4j",
+      "name": "BUFFETT / BRK.Bx",
+      "liquidity_usd": 25172.5625,
+      "volume_24h_usd": 5956668.07286848,
+      "price_change_24h_pct": -28.69,
+      "volume_liquidity_ratio": 236.633361139474,
+      "liquidity_change_pct": null,
+      "flags": [
+        "Liquidity below $50,000",
+        "24h volume / current liquidity at least 10x"
+      ]
+    },
+    {
+      "id": "solana_uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+      "address": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+      "name": "Jellykit / SOL",
+      "liquidity_usd": 68054.1453,
+      "volume_24h_usd": 3944914.98214388,
+      "price_change_24h_pct": 2295.834,
+      "volume_liquidity_ratio": 57.96729890227392,
+      "liquidity_change_pct": null,
+      "flags": [
+        "24h volume / current liquidity at least 10x",
+        "Absolute 24h price move at least 30%"
+      ]
+    },
+    {
+      "id": "solana_31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+      "address": "31p1hptjhFo6ZD8oBqkfutNXQKGGPyi7YcEAfsyKW777",
+      "name": "Bonk / USDC",
+      "liquidity_usd": 200116.3043,
+      "volume_24h_usd": 2705495.83722374,
+      "price_change_24h_pct": -1.184,
+      "volume_liquidity_ratio": 13.519617238023018,
+      "liquidity_change_pct": null,
+      "flags": [
+        "24h volume / current liquidity at least 10x"
+      ]
+    },
+    {
+      "id": "solana_5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "address": "5BQCndqT4ZHv4PDqVX4kXD2rZNLfDb64akKd1ATrVwsz",
+      "name": "STONK / USDC",
+      "liquidity_usd": 188810.3302,
+      "volume_24h_usd": 4290398.42048134,
+      "price_change_24h_pct": 17.552,
+      "volume_liquidity_ratio": 22.723324597423645,
+      "liquidity_change_pct": null,
+      "flags": [
+        "24h volume / current liquidity at least 10x"
+      ]
+    },
+    {
+      "id": "solana_zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "name": "STONK / SOL",
+      "liquidity_usd": 465292.1705,
+      "volume_24h_usd": 6677031.23210628,
+      "price_change_24h_pct": 17.431,
+      "volume_liquidity_ratio": 14.350190386679373,
+      "liquidity_change_pct": null,
+      "flags": [
+        "24h volume / current liquidity at least 10x"
+      ]
+    },
+    {
+      "id": "solana_3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "address": "3C5YE97HADPDxZehYq9Cis8AXr9aNyrUsczKzE1nDbW9",
+      "name": "TRUMP / USDC",
+      "liquidity_usd": 3568027.9743,
+      "volume_24h_usd": 7816732.71201441,
+      "price_change_24h_pct": -18.177,
+      "volume_liquidity_ratio": 2.1907711397772744,
+      "liquidity_change_pct": null,
+      "flags": []
+    },
+    {
+      "id": "solana_4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama",
+      "address": "4w2cysotX6czaUGmmWg13hDpY4QEMG2CzeKYEQyK9Ama",
+      "name": "TROLL / SOL",
+      "liquidity_usd": 1901406.1011,
+      "volume_24h_usd": 431684.704423968,
+      "price_change_24h_pct": -9.768,
+      "volume_liquidity_ratio": 0.22703445843275147,
+      "liquidity_change_pct": null,
+      "flags": []
+    },
+    {
+      "id": "solana_B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "name": "SI / NVDAx",
+      "liquidity_usd": 494928.6965,
+      "volume_24h_usd": 1218711.91029586,
+      "price_change_24h_pct": 20.719,
+      "volume_liquidity_ratio": 2.4623989655767713,
+      "liquidity_change_pct": null,
+      "flags": []
+    },
+    {
+      "id": "solana_FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
+      "address": "FnzKY6x7entQ1eR3D225dQyT7ybfka4PskBMQhb8L3CC",
+      "name": "ANSEM / SOL",
+      "liquidity_usd": 781764.6112,
+      "volume_24h_usd": 820371.081770571,
+      "price_change_24h_pct": 13.222,
+      "volume_liquidity_ratio": 1.0493837531367791,
+      "liquidity_change_pct": null,
+      "flags": []
+    },
+    {
+      "id": "solana_HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "address": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "name": "JOB / SOL",
+      "liquidity_usd": 224023.6726,
+      "volume_24h_usd": 2057084.25651003,
+      "price_change_24h_pct": 2.347,
+      "volume_liquidity_ratio": 9.18244144752955,
+      "liquidity_change_pct": null,
+      "flags": []
+    },
+    {
+      "id": "solana_HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+      "address": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+      "name": "CATE / SOL",
+      "liquidity_usd": 1457691.6735,
+      "volume_24h_usd": 1825884.82663712,
+      "price_change_24h_pct": 17.443,
+      "volume_liquidity_ratio": 1.252586441859181,
+      "liquidity_change_pct": null,
+      "flags": []
+    },
+    {
+      "id": "solana_Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "address": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+      "name": "mihao / SOL",
+      "liquidity_usd": 289673.4007,
+      "volume_24h_usd": 902660.855107096,
+      "price_change_24h_pct": -5.024,
+      "volume_liquidity_ratio": 3.1161330413003157,
+      "liquidity_change_pct": null,
+      "flags": []
+    },
+    {
+      "id": "solana_Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+      "address": "Q2sPHPdUWFMg7M7wwrQKLrn619cAucfRsmhVJffodSp",
+      "name": "USELESS / SOL",
+      "liquidity_usd": 2663628.5571,
+      "volume_24h_usd": 1072989.49588932,
+      "price_change_24h_pct": -2.484,
+      "volume_liquidity_ratio": 0.4028300015890831,
+      "liquidity_change_pct": null,
+      "flags": []
+    }
+  ],
+  "unavailable_pool_ids": []
+}
