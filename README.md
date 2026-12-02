@@ -4,7 +4,7 @@ Auditable Solana liquidity field notes for researchers and writers. Built on 2 D
 
 ## Current status
 
-Working local prototype, not a submitted or accepted contest entry. The first live CoinGecko request succeeded and offline replay works. An unauthenticated request returned HTTP 401; after obtaining complimentary Analyst access, an authenticated comparison succeeded. No prize has been earned. Superteam profile, API access, an authenticated live comparison and the unlisted demo video are complete. Final contest submission remains outstanding. The animations below replay captured program output and saved data; they are not browser screenshots or a continuous screen recording.
+Working local prototype, not a submitted or accepted contest entry. The first live CoinGecko request succeeded and offline replay works. A subsequent live comparison request returned HTTP 401; authenticated API access is required to finish live comparison verification. No prize has been earned. Superteam profile and the API-access request are complete; the API key is pending. Labelled output-replay demo media is prepared; publishing the video, live comparison verification and final submission remain outstanding. The animations below replay captured program output and saved data; they are not browser screenshots or a continuous screen recording.
 
 ## Run
 
@@ -55,12 +55,5 @@ AI disclosure: Codex researched the opportunity, designed and wrote this prototy
 
 ![Saved evidence and tests](evidence-demo.gif)
 
-See DEMO_NOTES.txt and recorded-output.json for provenance. The demo is 72 seconds and contains no voiceover. It was recorded before the authenticated comparison and correctly labels that test as pending at recording time. The later result is documented below.
-
-
-## Authenticated live verification
-
-On 2 December 2026 at 16:34 UTC, the prototype used two CoinGecko API requests to obtain 21 pools and compare all 20 baseline pools. No baseline pool was unavailable. The second request revisited a pool outside the current trending list. See verified-snapshot.json, verified-report.json and verified-report.html. The key was supplied through a process environment variable and is absent from all published files.
-
-[Unlisted prototype demo on YouTube](https://youtu.be/AF5c97oEQlQ). The video replays genuine output captured before this later authenticated run; its pending-test caption is historical, not the current status.
+See DEMO_NOTES.txt and recorded-output.json for provenance. The local MP4 is 72 seconds and contains no voiceover. No live authenticated comparison is claimed.
 
