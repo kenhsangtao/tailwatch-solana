@@ -47,3 +47,9 @@ The following GIFs are labelled replays of captured program output and saved evi
 
 <img width="1280" height="720" alt="evidence-demo" src="https://github.com/user-attachments/assets/079d5fc8-2fc7-4dbd-92b8-c7f6bc0f9a32" />
 <img width="1280" height="720" alt="replay-demo" src="https://github.com/user-attachments/assets/e697ee2c-9657-4c54-91e5-1da0077ca9bb" />
+
+## Authenticated evidence archive
+
+
+The attached archive contains the complete raw snapshot and generated JSON/HTML report from the successful 16:34 UTC authenticated comparison. No API key is included.
+[verified-comparison.zip](https://github.com/user-attachments/files/35753896/verified-comparison.zip)
