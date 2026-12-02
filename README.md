@@ -4,7 +4,7 @@ Auditable Solana liquidity field notes for researchers and writers. Built on 2 D
 
 ## Current status
 
-Working local prototype, not a submitted or accepted contest entry. The first live CoinGecko request succeeded and offline replay works. A subsequent live comparison request returned HTTP 401; authenticated API access is required to finish live comparison verification. No prize has been earned. Account registration, regional eligibility confirmation, public GitHub publication, demo recording and final submission remain outstanding. Screenshots and video have not been captured; the browser tool blocked opening the local report.
+Working local prototype, not a submitted or accepted contest entry. The first live CoinGecko request succeeded and offline replay works. A subsequent live comparison request returned HTTP 401; authenticated API access is required to finish live comparison verification. No prize has been earned. Account registration, regional eligibility confirmation, demo recording and final submission remain outstanding. Screenshots and video have not been captured; the browser tool blocked opening the local report.
 
 ## Run
 
